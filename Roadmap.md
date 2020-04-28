@@ -22,6 +22,7 @@
 
 ## Bonus Modules Ideas
 
+* Host code on Github repo
 * Adding a balance
 * Consuming Webhooks
 * More complex password requirements
