@@ -19,3 +19,9 @@
 * 3 easy end points
 
 ## Module 5 - Integrating with the Dwolla API
+
+## Bonus Modules Ideas
+
+* Adding a balance
+* Consuming Webhooks
+* More complex password requirements
