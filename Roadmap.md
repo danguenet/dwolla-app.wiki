@@ -14,7 +14,7 @@
 * passport
 * sessions
 
-# Module 4.5 - Intro to Dwolla API
+## Module 4.5 - Intro to Dwolla API
 
 * 3 easy end points
 
