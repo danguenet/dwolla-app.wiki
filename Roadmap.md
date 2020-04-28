@@ -25,3 +25,6 @@
 * Adding a balance
 * Consuming Webhooks
 * More complex password requirements
+* Create dev, test, prod environments
+* run tests before merging to master (github actions or travis)
+* Create build pipeline
